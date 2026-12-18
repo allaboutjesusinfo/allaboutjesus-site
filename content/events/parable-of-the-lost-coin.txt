@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=9qccPk8ks0E
 talk title: Parable of the Lost Coin
 notes: notes/parable-of-the-lost-coin.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/35.Parable.of.the.Lost.Coin.audio.mp3
 talk number: 35
 old notes file: Notes - Parable of the Lost Coin.pdf
 link:

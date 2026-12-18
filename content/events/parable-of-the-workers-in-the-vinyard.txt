@@ -6,6 +6,6 @@ luke:
 john:
 talk:
 notes: notes/parable-of-the-workers-in-the-vinyard.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/45.Parable.of.Generous.Employer.audio.mp3
 talk number: 45
 link:

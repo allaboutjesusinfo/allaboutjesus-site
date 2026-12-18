@@ -7,7 +7,7 @@ john: 12:12-19
 talk: https://www.youtube.com/watch?v=b_8BX_t4w7E
 talk title: Jesus and the Triumphant Entry
 notes: notes/triumphal-entry-into-jerusalem.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/08.Jesus.triumphal.entry.audio.mp3
 talk number: 08
 old notes file: Notes - Jesus' triumphal entry.pdf
 link: https://www.youtube.com/watch?v=9qibJ7lXaq0&list=PLk1F

@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=hl1wZIy9q7I
 talk title: Jesus said - I am the Good Shepherd
 notes: notes/jesus-the-good-shepherd.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/37.I.am.the.Good.Shepherd.audio.mp3
 talk number: 37
 old notes file: Notes - Jesus said I am the Good Shepherd.pdf
 link:

@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=UO3UewL69V0
 talk title: Jesus & his mother Mary
 notes: notes/wise-men-visit-escape-to-egypt.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/06.Jesus.and.Mother.Mary.audio.mp3
 talk number: 06
 old notes file: Notes - Jesus and his mother Mary.pdf
 link:

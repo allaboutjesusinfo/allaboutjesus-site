@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=C2ERUrAhQk4
 talk title: Parable of the shrewd manager
 notes: notes/parable-of-the-unrighteous-steward.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/11.Parable.of.shrewd.manager.audio.mp3
 talk number: 11
 old notes file: Notes - The Parable of the shrewd manager.pdf
 link:

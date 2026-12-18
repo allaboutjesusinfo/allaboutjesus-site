@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=aVj4CD4UH0o
 talk title: Jesus said I will give you rest (from stress !)
 notes: notes/jesus-says-i-will-give-you-rest.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/80.Jesus.said.I.give.you.rest.mp3
 talk number: 80
 old notes file: 80 Notes -Come to me and find rest.pdf
 link:

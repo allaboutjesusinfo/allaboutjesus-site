@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=ZxIDAxU4Mno
 talk title: Parable of the Pharisee & the Tax Collector
 notes: notes/parable-of-the-pharisee-and-tax-collector.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/42.Pharisee.Tax.Collector.parable.audio.mp3
 talk number: 42
 old notes file: Notes - The Parable of the Pharisee and the Tax Collector.pdf
 link:

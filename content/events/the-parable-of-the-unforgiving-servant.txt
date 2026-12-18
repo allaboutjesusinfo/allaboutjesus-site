@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=uGPXhT4GUUE
 talk title: Parable of the unforgiving servant
 notes: notes/the-parable-of-the-unforgiving-servant.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/39.Parable.of.the.unforgiving.servant.audio.mp3
 talk number: 39
 old notes file: Notes - Parable of Unforgiving servant.pdf
 link:

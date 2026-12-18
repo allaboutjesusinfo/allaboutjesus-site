@@ -7,7 +7,7 @@ john: 20:25-29
 talk: https://www.youtube.com/watch?v=CH5o3tysQIY
 talk title: Jesus said - Happy are those who believe without seeing
 notes: notes/jesus-and-thomas.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/40.Happy.are.those.who.believe.without.seeing.audio.mp3
 talk number: 40
 old notes file: Notes - Jesus and Thomas.pdf
 link:

@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=5yt-BcmAOQo
 talk title: The parable of the foolish virgins
 notes: notes/parable-of-the-10-virgins.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/38.Foolish.Virgins.parable.audio.mp3
 talk number: 38
 old notes file: Notes - Parable of the foolish virgin.pdf
 link:

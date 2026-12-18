@@ -6,6 +6,6 @@ luke:
 john:
 talk:
 notes: notes/parable-of-the-weeds.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/93.Parable.of.the.wheat.and.tares.wav
 talk number: 93
 link:

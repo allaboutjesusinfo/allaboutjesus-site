@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=jKvVqEKxK8E
 talk title: Parable of the Hidden Treasure
 notes: notes/parable-of-the-hidden-treasure.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/41.Parable.of.hidden.treasure.audio.mp3
 talk number: 41
 old notes file: Notes - hidden treasure talk-1.pdf
 link: https://www.youtube.com/watch?v=XaHb5O1B8E4

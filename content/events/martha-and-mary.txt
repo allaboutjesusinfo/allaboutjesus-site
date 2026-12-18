@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=Fm8tISbBXa4
 talk title: Jesus Martha and Mary
 notes: notes/martha-and-mary.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/28.Jesus.Martha.and.Mary.audio.mp3
 talk number: 28
 old notes file: Notes - Jesus Martha and Mary.pdf
 link:

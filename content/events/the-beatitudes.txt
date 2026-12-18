@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=IYNr5mFNA2k&feature=youtu.be
 talk title: Happy are the Poor in Spirit ( living the Beatitudes )
 notes: notes/the-beatitudes.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/75.Happy.are.the.Poor.in.Spirit.mp3
 talk number: 75
 old notes file: Notes - Happy are the Poor in Spirit.pdf
 link:

@@ -7,7 +7,7 @@ john: 14:8-21
 talk: https://www.youtube.com/watch?v=ZoTH1mwIRdw
 talk title: Jesus said - They will do even greater things
 notes: notes/they-will-do-even-greater-things.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/34.They.will.do.greater.things.audio.mp3
 talk number: 34
 old notes file: Notes - Greater things sermon.pdf
 link:

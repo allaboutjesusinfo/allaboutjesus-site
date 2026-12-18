@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=3HfTTg3Nogo
 talk title: Jesus and the Syrophoenician woman
 notes: coming soon
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/25.Jesus.and.Syro-Phoenician.woman.audio.mp3
 talk number: 25
 old notes file: Notes - The Syro-Phoenician woman.pdf
 link:

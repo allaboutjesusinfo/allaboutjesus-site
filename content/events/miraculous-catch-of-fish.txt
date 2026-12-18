@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=YTR5S3EttfY
 talk title: Jesus and the Miraculous Catch of Fish
 notes: notes/miraculous-catch-of-fish.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/18.Miraculous.catch.of.fish.audio.mp3
 talk number: 18
 old notes file: Jesus and the miraculous catch of fish.pdf
 link:

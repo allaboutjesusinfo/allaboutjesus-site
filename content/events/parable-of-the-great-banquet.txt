@@ -7,7 +7,7 @@ john:
 talk: http://www.youtube.com/watch?v=9dp8JkmBZq4
 talk title: Jesus and the parable of the great banquet
 notes: notes/parable-of-the-great-banquet.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/14.Parable.of.the.great.banquet.audio.mp3
 talk number: 14
 old notes file: Notes - Parable of the Great Banquet.pdf
 link:

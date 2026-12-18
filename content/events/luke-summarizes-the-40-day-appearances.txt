@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=y9dAgTSYQ6o
 talk title: Jesus said You will be my witness  Acts 1:8
 notes: notes/luke-summarizes-the-40-day-appearances.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/83.Be.my.witnesses.mp3
 talk number: 83
 old notes file: 83 Notes - You will be my witnesses.pdf
 link:

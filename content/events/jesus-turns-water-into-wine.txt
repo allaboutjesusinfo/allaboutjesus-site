@@ -7,7 +7,7 @@ john: 2:1-12
 talk: http://www.youtube.com/watch?v=3FZ4ElzPKFI
 talk title: Jesus turns water into wine
 notes: notes/jesus-turns-water-into-wine.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/05.Water.into.Wine.audio.mp3
 talk number: 05
 old notes file: Notes - Jesus turns water into wine.pdf
 link:

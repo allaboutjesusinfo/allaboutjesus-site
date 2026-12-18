@@ -6,6 +6,6 @@ luke: 24:50-53
 john:
 talk:
 notes: notes/jesus-ascends-into-heaven.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/92.Ascension.of.Jesus.mp3
 talk number: 92
 link:

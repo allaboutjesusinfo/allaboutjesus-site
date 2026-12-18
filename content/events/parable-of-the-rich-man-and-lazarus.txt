@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=putoWrwrJy8
 talk title: Parable of Lazarus and the Rich Man
 notes: notes/parable-of-the-rich-man-and-lazarus.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/22.Parable.of.Rich.man.and.Lazarus.audio.mp3
 talk number: 22
 old notes file: Notes - Lazarus and the Rich Man.pdf
 link:

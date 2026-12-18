@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=k0Zg4AJ2EXM&feature=youtu.be
 talk title: The Family of Jesus - and its sexual history
 notes: notes/family-tree-of-jesus.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/74.Family.Tree.of.Jesus.mp3
 talk number: 74
 old notes file: Notes - The Family Tree of Jesus.pdf
 link:

@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=zVp1HfNsa3s
 talk title: Jesus is tempted in the wilderness
 notes: notes/temptation-of-jesus.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/81.Jesus.is.tempted.mp3
 talk number: 81
 old notes file: 81 Notes - Jesus is tempted.pdf
 link:

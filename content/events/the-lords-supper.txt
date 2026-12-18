@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=Gozg3-LXpuw
 talk title: The Lords Supper (First Communion)
 notes: notes/the-lords-supper.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/61.Lords.Supper.audio.mp3
 talk number: 61
 old notes file: Notes - The Lords Supper.pdf
 link:

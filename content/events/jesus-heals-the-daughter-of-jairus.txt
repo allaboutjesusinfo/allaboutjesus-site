@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=q3w4vTsdoOQ
 talk title: Jesus raises Jairus' daughter to life
 notes: notes/jesus-heals-the-daughter-of-jairus.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/77.jairus.daughter.audio.mp3
 talk number: 77
 old notes file: 77 Notes - Jesus raises Jairus' daughter.pdf
 link:

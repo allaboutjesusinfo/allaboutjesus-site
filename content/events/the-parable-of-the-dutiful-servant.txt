@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=0T1ntwWmj9M
 talk title: Parable of the dutiful servant
 notes: notes/the-parable-of-the-dutiful-servant.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/19.Parable.of.Dutiful.Servant.audio.mp3
 talk number: 19
 old notes file: Notes - The Parable of the dutiful servant.pdf
 link:

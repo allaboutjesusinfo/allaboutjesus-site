@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=bnrhBiOXAW0&t=52s
 talk title: Parable of the Lost Sons (Part 1 - The Prodigal Son)
 notes: notes/parable-of-the-prodigal-son-part-1-younger-son.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/57.Lost.Son.Pt.1.Younger.audio.mp3
 talk number: 57
 old notes file: Notes - The Prodigal - the younger son.pdf
 link:

@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=dsIr6h281XE&feature=youtu.be
 talk title: Parable of the Gold Coins
 notes: notes/parable-of-the-gold-coins.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/24.Parable.of.the.Gold.Coins.audio.mp3
 talk number: 24
 old notes file: 24 Notes - The Parable of the Gold Coins.pdf
 link:

@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=QUMbRhrk04M
 talk title: Jesus opposes the purity laws Mark 7:1-23
 notes: notes/jesus-explains-things-that-make-a-person-unclean.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/85.Jesus.opposes.purity.laws.mp3
 talk number: 85
 old notes file: 85 Notes - Jesus opposes the purity laws.pdf
 link:

@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=fGB3bkUNK9k
 talk title: Jesus is born in Bethlehem
 notes: notes/birth-of-jesus-in-bethlehem.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/26.Jesus.is.born.in.Bethlehem.audio.mp3
 talk number: 26
 old notes file: Notes - Jesus in born in Bethlehem.pdf
 link: https://www.youtube.com/watch?v=USalIdFCr9U

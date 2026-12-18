@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=s3l6WxGJt9s
 talk title: Parable of the vineyard
 notes: notes/parable-of-the-tenants-in-the-vinyard.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/33.Tenants.in.the.vineyard.parable.audio.mp3
 talk number: 33
 old notes file: Notes - Parable of the tenants in the Vineyard.pdf
 link:

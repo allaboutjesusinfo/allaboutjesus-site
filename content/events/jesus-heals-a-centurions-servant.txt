@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=mdSCrEQOTVM
 talk title: Jesus heals the centurions servant
 notes: notes/jesus-heals-a-centurions-servant.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/27.Jesus.heals.Centurions.servant.audio.mp3
 talk number: 27
 old notes file: Notes - Jesus heals the Centurions servant.pdf
 link:

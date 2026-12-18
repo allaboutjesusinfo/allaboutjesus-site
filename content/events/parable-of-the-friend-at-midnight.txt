@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=_cSx4OtMzZk
 talk title: Parable of the Friend at Midnight
 notes: notes/parable-of-the-friend-at-midnight.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/09.Parable.of.the.Friend.at.Midnight.audio.mp3
 talk number: 09
 old notes file: Notes - The Parable of the  friend at midnight.pdf
 link:

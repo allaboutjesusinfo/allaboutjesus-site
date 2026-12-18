@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=Uy_k8ED-qS0
 talk title: Jesus and Paul (The Road to Damascus)
 notes: notes/jesus-appears-to-paul.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/55.Jesus.appears.to.Paul.audio.mp3
 talk number: 55
 old notes file: Notes - Jesus appears to Paul.pdf
 link:

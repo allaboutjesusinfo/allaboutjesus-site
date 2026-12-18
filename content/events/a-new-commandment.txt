@@ -7,7 +7,7 @@ john: 13:31-35
 talk: https://www.youtube.com/watch?v=fwkyJwwBVwg&feature=youtu.be
 talk title: Jesus says  Love one another as I love you
 notes: notes/a-new-commandment.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/71.Jesus.said.love.one.another.audio.mp3
 talk number: 71
 old notes file: Notes - Jesus said Love one another as I have loved you.pdf
 link:

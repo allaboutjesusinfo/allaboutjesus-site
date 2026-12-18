@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=guKFoXWDdck&t=398s
 talk title: Jesus sends out his 12 disciples
 notes: notes/12-sent-out-to-preach.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/59.Jesus.sends.out.12.audio.mp3
 talk number: 59
 old notes file: Notes - Jesus sends out the 12 disciples.pdf
 link:

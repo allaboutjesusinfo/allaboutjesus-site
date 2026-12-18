@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=1nTdKl34C74
 talk title: Jesus and Zacchaeus  (and the healing of Blind Bartimaeus)
 notes: notes/jesus-and-zacchaeus.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/21.Jesus.and.Zacchaeus.audio.mp3
 talk number: 21
 old notes file: Notes - Jesus and Zacchaeus.pdf
 link:

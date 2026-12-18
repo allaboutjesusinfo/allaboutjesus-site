@@ -7,7 +7,7 @@ john: 19:28-37
 talk: https://www.youtube.com/watch?v=6HHIaM8EuHk
 talk title: Jesus said It Is Finished
 notes: notes/the-death-of-jesus.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/68.It.is.finished.full.audio.mp3
 talk number: 68
 old notes file: Notes-Jesus said It is finished.pdf
 link:

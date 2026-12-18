@@ -7,7 +7,7 @@ john:
 talk: https://youtu.be/iPX7Xb9L-cA
 talk title: Jesus said - I will build my Church
 notes: notes/peter-confesses-that-jesus-is-the-christ.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/52.I.build.my.church.audio.mp3
 talk number: 52
 old notes file: Notes - I will build my Church.pdf
 link:

@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=i4o86AAw94I
 talk title: Jesus and the widow at Nain
 notes: notes/widow-of-nains-son-is-raised.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/01.Widow.at.Nains.son.audio.mp3
 talk number: 01
 old notes file: Notes - Jesus and the Widow at Nain.pdf
 link:

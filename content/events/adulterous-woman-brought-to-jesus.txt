@@ -7,7 +7,7 @@ john: 8:1-11
 talk: http://www.youtube.com/watch?v=qTgOyvBOEvg
 talk title: Jesus and the woman taken in adultery
 notes: notes/adulterous-woman-brought-to-jesus.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/30.Woman.caught.in.adultery.audio.mp3
 talk number: 30
 old notes file: Notes - Jesus and woman caught in adultery.pdf
 link:

@@ -7,7 +7,7 @@ john:
 talk: http://www.youtube.com/watch?v=qRijnpy_mes
 talk title: Parable of the Rich Fool
 notes: notes/the-parable-of-the-rich-fool.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/31.Parable.of.the.Rich.Fool.audio.mp3
 talk number: 31
 old notes file: Notes - The Rich Fool  sermon.pdf
 link:

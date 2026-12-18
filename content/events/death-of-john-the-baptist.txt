@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=J-xZecsGWoA
 talk title: Story of John the Baptist
 notes: notes/death-of-john-the-baptist.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/16.Jesus.and.John.the.baptist.audio.mp3
 talk number: 16
 old notes file: Notes - Death of John The Baptist.pdf
 link:

@@ -7,7 +7,7 @@ john: 21:15-23
 talk: https://www.youtube.com/watch?v=Q4F6NzIIqyw
 talk title: Jesus & Peter: Do you love me?
 notes: notes/jesus-questions-peter-3-times.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/03.Peter.Do.you.love.me.audio.mp3
 talk number: 03
 old notes file: Notes - Jesus and Peter - Do you love me.pdf
 link:

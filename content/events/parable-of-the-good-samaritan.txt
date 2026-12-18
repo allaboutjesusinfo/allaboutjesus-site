@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=adz0C7O1Q2s&t=1s
 talk title: The parable of the Good Samaritan
 notes: notes/parable-of-the-good-samaritan.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/66.Good.samaritan.parable.audio.mp3
 talk number: 66
 old notes file: Notes-Parable of the Good Samaritan.pdf
 link:

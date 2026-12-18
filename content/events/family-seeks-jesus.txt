@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=oRs89BI29II&feature=youtu.be
 talk title: Mother and Brothers Mark 3:31-35
 notes: notes/family-seeks-jesus.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/82.Mother.and.brothers.wav
 talk number: 82
 old notes file: 82 Notes - You are my mother and brothers.pdf
 link:

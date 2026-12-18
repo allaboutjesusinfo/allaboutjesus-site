@@ -7,7 +7,7 @@ john: 8:12-20
 talk: https://www.youtube.com/watch?v=9-Nw1tcDiGI
 talk title: Jesus said - I am the Light of the World
 notes: notes/i-am-the-light-of-the-world.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/43.I.am.the.light.of.the.world.audio.mp3
 talk number: 43
 old notes file: Notes - Light of the World.pdf
 link:

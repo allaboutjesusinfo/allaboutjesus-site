@@ -7,7 +7,7 @@ john: 6:15-21
 talk: https://www.youtube.com/watch?v=gJ10z3qUWKQ
 talk title: Jesus Walks on Water
 notes: notes/jesus-walks-on-water.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/54.Jesus.walks.on.water.audio.mp3
 talk number: 54
 old notes file: Notes - Jesus Walks on Water.pdf
 link:

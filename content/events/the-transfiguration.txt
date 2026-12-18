@@ -6,6 +6,6 @@ luke: 9:28-36
 john:
 talk:
 notes: notes/the-transfiguration.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/88.Transfiguration.of.Jesus.mp3
 talk number: 88
 link:

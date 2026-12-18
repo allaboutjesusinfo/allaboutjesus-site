@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=jH1t1P9Jd50
 talk title: Parable of the Widow and the Judge
 notes: notes/parable-of-the-widow-and-the-judge.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/23.Parable.of.the.Judge.and.the.Widow.audio.mp3
 talk number: 23
 old notes file: Notes -The Parable of the Widow and the Judge.pdf
 link:

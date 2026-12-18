@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=c_qPwH5NVXs
 talk title: Jesus on the Road to Emmaus ( your journey of transformation)
 notes: notes/jesus-on-the-road-to-emmaus.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/79.Road.to.Emmaus.mp3
 talk number: 79
 old notes file: 79 Notes - Jesus on the Road to Emmaus.pdf
 link:

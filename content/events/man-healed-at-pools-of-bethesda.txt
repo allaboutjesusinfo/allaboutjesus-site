@@ -7,7 +7,7 @@ john: 5:1-15
 talk: https://www.youtube.com/watch?v=jSa5A3OL8tE&feature=youtu.be
 talk title: Jesus heals at the Pool of Bethesda
 notes: notes/man-healed-at-pools-of-bethesda.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/51.The.pool.of.Bethesda.audio.mp3
 talk number: 51
 old notes file: Notes - Jesus heals a paralysed man (Bethesday Pool).pdf
 link:

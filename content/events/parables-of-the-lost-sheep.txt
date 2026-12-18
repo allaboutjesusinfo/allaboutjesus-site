@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=1wB9sJOa-go
 talk title: Parable of the Lost Sheep
 notes: notes/parables-of-the-lost-sheep.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/36.Parable.of.the.lost.sheep.audio.mp3
 talk number: 36
 old notes file: Notes - Parable of the Lost Sheep.pdf
 link:

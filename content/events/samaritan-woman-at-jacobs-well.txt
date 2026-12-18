@@ -7,7 +7,7 @@ john: 4:1-26
 talk: https://www.youtube.com/watch?v=2W3d5oMzFg4&list=PLk1F-6UoB5arVW8h_9uUNbaDLHO-eA9_6
 talk title: Jesus and the Samaritan Woman
 notes: notes/samaritan-woman-at-jacobs-well.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/02.Samaritan.Woman.at.the.Well.audio.mp3
 talk number: 02
 old notes file: Notes -  Jesus and the Samaritan Woman.pdf
 link:

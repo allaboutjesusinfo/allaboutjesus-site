@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=oLiraj_honk
 talk title: Jesus heals the sick in the Decapolis
 notes: notes/many-healed-on-a-mountain.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/84.Decapolis.healings.mp3
 talk number: 84
 old notes file: 84 Notes - Jesus heals in the Decapolis.pdf
 link:

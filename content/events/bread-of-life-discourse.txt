@@ -7,7 +7,7 @@ john: 6:22-7:1
 talk: https://www.youtube.com/watch?v=Nxgnb7yHzpg
 talk title: Jesus said I am the Bread of Life
 notes: notes/bread-of-life-discourse.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/64.I.am.the.bread.of.life.audio.mp3
 talk number: 64
 old notes file: Notes - The Bread of Life.pdf
 link:

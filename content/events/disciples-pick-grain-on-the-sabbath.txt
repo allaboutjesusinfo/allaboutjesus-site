@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=Bjm-iA3Map0
 talk title: Jesus, David and the Sabbath
 notes: notes/disciples-pick-grain-on-the-sabbath.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/17.Jesus.and.David.-.Sabbath.audio.mp3
 talk number: 17
 old notes file: Notes - Jesus, David and the Sabbath.pdf
 link:

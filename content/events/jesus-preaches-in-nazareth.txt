@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=wDoq_X2tEsc
 talk title: Jesus is lynched in Nazareth
 notes: notes/jesus-preaches-in-nazareth.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/07.Jesus.at.Nazareth.synagogue.audio.mp3
 talk number: 07
 old notes file: Notes - Jesus is lynched in Nazareth.pdf
 link:

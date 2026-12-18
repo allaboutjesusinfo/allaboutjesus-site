@@ -7,7 +7,7 @@ john:
 talk: http://www.youtube.com/watch?v=_3H0Qx0YXyU&feature=youtu.be
 talk title: Jesus heals a paralysed man
 notes: notes/jesus-cures-a-paralytic.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/73.Jesus.heals.paralytic.audio.mp3
 talk number: 73
 old notes file: Notes - Jesus heals the paralytic-1.pdf
 link:

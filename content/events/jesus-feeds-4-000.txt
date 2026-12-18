@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=wqrp7sXha68&feature=youtu.be
 talk title: Jesus feeds the 4000
 notes: notes/jesus-feeds-4-000.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/65.Jesus.feeds.4000.audio.mp3
 talk number: 65
 old notes file: Notes - Jesus feeds the 4000.pdf
 link:

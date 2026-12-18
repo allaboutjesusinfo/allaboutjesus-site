@@ -7,7 +7,7 @@ john: 11:1-44
 talk: https://www.youtube.com/watch?v=cU_aSJk38wU&feature=youtu.be
 talk title: Jesus raises Lazarus ( I am the Resurrection and the Life )
 notes: notes/jesus-raises-lazarus.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/62.Jesus.raises.Lazarus.audio.mp3
 talk number: 62
 old notes file: Notes - Lazarus.pdf
 link:

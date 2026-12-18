@@ -7,7 +7,7 @@ john: 10:22-39
 talk: https://www.youtube.com/watch?v=c9AxgPqmZpQ&t=391s
 talk title: Jesus said - My sheep hear my voice
 notes: notes/jews-confront-christ-about-being-the-messiah.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/50.My.sheep.hear.my.voice.audio.mp3
 talk number: 50
 old notes file: Notes - sheep hear my voice.pdf
 link:

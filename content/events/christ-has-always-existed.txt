@@ -7,7 +7,7 @@ john: 1:1-18
 talk: https://www.youtube.com/watch?v=bT0It82i-Jw&t=203s
 talk title: Jesus is God (and always existed) - John 1
 notes: notes/christ-has-always-existed.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/60.Jesus.always.existed.John.1.audio.mp3
 talk number: 60
 old notes file: Notes - Jesus always existed.pdf
 link:

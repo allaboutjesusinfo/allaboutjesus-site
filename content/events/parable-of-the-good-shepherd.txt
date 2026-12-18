@@ -6,6 +6,6 @@ luke:
 john: 10:1-21
 talk:
 notes: notes/parable-of-the-good-shepherd.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/89.Jesus.said.I.am.The.Gate.mp3
 talk number: 89
 link:

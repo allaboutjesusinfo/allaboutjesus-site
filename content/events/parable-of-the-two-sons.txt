@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=VG-A53jPo_4
 talk title: The Parable of the Two Sons
 notes: coming soon
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/47.Parable.of.the.two.sons.audio.mp3
 talk number: 47
 old notes file: Notes - The Parable of two sons.pdf
 link:

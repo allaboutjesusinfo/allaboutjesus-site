@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=-CTJmr18Ups
 talk title: Parable of the Pearl
 notes: notes/parable-of-the-pearl.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/32.Pearl.of.Great.Price.parable.audio.mp3
 talk number: 32
 old notes file: Notes - The Pearl of Great Price.pdf
 link: https://www.youtube.com/watch?v=9dKNaQwhM-I

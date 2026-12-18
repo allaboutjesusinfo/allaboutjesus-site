@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=nD7r_f7Wjvs
 talk title: The Parable of the Sower
 notes: notes/parable-of-the-soils-or-sower.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/10.Parable.of.the.sower.audio.mp3
 talk number: 10
 old notes file: Notes - The Parable of the soils.pdf
 link:

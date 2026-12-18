@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=bYs8UqGh_oc
 talk title: Jesus heals a bleeding lady
 notes: notes/ill-woman-is-healed-by-touching-jesus.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/78.bleeding.lady.audio.mp3
 talk number: 78
 old notes file: 78 Notes - Jesus heals a bleeding lady.pdf
 link:

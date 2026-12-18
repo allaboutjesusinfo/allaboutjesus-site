@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=YiIeLnbZD4c&t=16s
 talk title: Parable of the sheep and goats
 notes: notes/parable-of-the-sheep-goats.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/67.Parable.of.the.sheep.and.goats.audio.mp3
 talk number: 67
 old notes file: Notes-Parable of the Sheep and Goats.pdf
 link:

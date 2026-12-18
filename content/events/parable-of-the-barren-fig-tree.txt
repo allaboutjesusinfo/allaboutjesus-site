@@ -7,7 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=DUksNl9l0sE
 talk title: (this video is no longer available on YouTube)
 notes: notes/parable-of-the-barren-fig-tree.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/53.The.Barren.fig.tree.parable.audio.mp3
 talk number: 53
 old notes file: Notes - Parable of the Barren Fig Tree.pdf
 link:

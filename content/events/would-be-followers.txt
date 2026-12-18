@@ -7,7 +7,7 @@ john:
 talk: http://www.youtube.com/watch?v=njS3B-xxlf8
 talk title: Jesus & the would-be followers
 notes: notes/would-be-followers.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/15.Would.be.followers.audio.mp3
 talk number: 15
 old notes file: Notes - Jesus and the would be followers.pdf
 link: http://www.youtube.com/watch?v=HDXs3a-DZ_o

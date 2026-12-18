@@ -7,7 +7,7 @@ john:
 talk: http://www.youtube.com/watch?v=RO0QABZtJmg&feature=youtu.be
 talk title: Jesus curses the fig tree
 notes: notes/jesus-curses-a-fig-tree.pdf
-audio: coming soon
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/72.Jesus.curses.fig.tree.audio.mp3
 talk number: 72
 old notes file: Notes - Jesus curses a fig tree.pdf
 link:
