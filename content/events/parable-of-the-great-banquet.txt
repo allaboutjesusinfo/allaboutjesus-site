@@ -6,6 +6,8 @@ luke: 14:15-24
 john:
 talk: http://www.youtube.com/watch?v=9dp8JkmBZq4
 talk title: Jesus and the parable of the great banquet
-notes: coming soon
+notes: notes/parable-of-the-great-banquet.pdf
+audio: coming soon
+talk number: 14
 old notes file: Notes - Parable of the Great Banquet.pdf
 link:

@@ -6,6 +6,8 @@ luke: 15:25-32
 john:
 talk: https://www.youtube.com/watch?v=YNM6K5KP5Rs&t=14s
 talk title: Parable of the Lost Sons (Part 2 - The Prodigals older brother)
-notes: coming soon
+notes: notes/parable-of-the-prodical-son-part-2-elder-son.pdf
+audio: coming soon
+talk number: 58
 old notes file: Notes - The elder son.pdf
 link:

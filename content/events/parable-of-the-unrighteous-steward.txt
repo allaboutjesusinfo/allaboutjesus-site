@@ -6,6 +6,8 @@ luke: 16:1-13
 john:
 talk: https://www.youtube.com/watch?v=C2ERUrAhQk4
 talk title: Parable of the shrewd manager
-notes: coming soon
+notes: notes/parable-of-the-unrighteous-steward.pdf
+audio: coming soon
+talk number: 11
 old notes file: Notes - The Parable of the shrewd manager.pdf
 link:

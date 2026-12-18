@@ -6,6 +6,8 @@ luke: 16:19-31
 john:
 talk: https://www.youtube.com/watch?v=putoWrwrJy8
 talk title: Parable of Lazarus and the Rich Man
-notes: coming soon
+notes: notes/parable-of-the-rich-man-and-lazarus.pdf
+audio: coming soon
+talk number: 22
 old notes file: Notes - Lazarus and the Rich Man.pdf
 link:

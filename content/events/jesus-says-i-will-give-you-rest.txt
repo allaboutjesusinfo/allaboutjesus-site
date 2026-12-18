@@ -6,6 +6,8 @@ luke:
 john:
 talk: https://www.youtube.com/watch?v=aVj4CD4UH0o
 talk title: Jesus said I will give you rest (from stress !)
-notes: coming soon
+notes: notes/jesus-says-i-will-give-you-rest.pdf
+audio: coming soon
+talk number: 80
 old notes file: 80 Notes -Come to me and find rest.pdf
 link:

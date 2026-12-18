@@ -6,6 +6,8 @@ luke: 10:38-42
 john:
 talk: https://www.youtube.com/watch?v=Fm8tISbBXa4
 talk title: Jesus Martha and Mary
-notes: coming soon
+notes: notes/martha-and-mary.pdf
+audio: coming soon
+talk number: 28
 old notes file: Notes - Jesus Martha and Mary.pdf
 link:

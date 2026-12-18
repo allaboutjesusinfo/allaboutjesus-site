@@ -6,6 +6,8 @@ luke: Acts 1:4-11
 john:
 talk: https://www.youtube.com/watch?v=y9dAgTSYQ6o
 talk title: Jesus said You will be my witness  Acts 1:8
-notes: coming soon
+notes: notes/luke-summarizes-the-40-day-appearances.pdf
+audio: coming soon
+talk number: 83
 old notes file: 83 Notes - You will be my witnesses.pdf
 link:

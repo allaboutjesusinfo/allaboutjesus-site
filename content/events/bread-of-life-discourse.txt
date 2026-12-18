@@ -6,6 +6,8 @@ luke:
 john: 6:22-7:1
 talk: https://www.youtube.com/watch?v=Nxgnb7yHzpg
 talk title: Jesus said I am the Bread of Life
-notes: coming soon
+notes: notes/bread-of-life-discourse.pdf
+audio: coming soon
+talk number: 64
 old notes file: Notes - The Bread of Life.pdf
 link:

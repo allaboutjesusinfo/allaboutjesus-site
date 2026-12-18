@@ -6,6 +6,8 @@ luke:
 john:
 talk: https://www.youtube.com/watch?v=wqrp7sXha68&feature=youtu.be
 talk title: Jesus feeds the 4000
-notes: coming soon
+notes: notes/jesus-feeds-4-000.pdf
+audio: coming soon
+talk number: 65
 old notes file: Notes - Jesus feeds the 4000.pdf
 link:

@@ -6,6 +6,8 @@ luke:
 john: 21:15-23
 talk: https://www.youtube.com/watch?v=Q4F6NzIIqyw
 talk title: Jesus & Peter: Do you love me?
-notes: coming soon
+notes: notes/jesus-questions-peter-3-times.pdf
+audio: coming soon
+talk number: 03
 old notes file: Notes - Jesus and Peter - Do you love me.pdf
 link:

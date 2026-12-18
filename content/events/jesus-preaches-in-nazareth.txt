@@ -6,6 +6,8 @@ luke: 4:14-30
 john:
 talk: https://www.youtube.com/watch?v=wDoq_X2tEsc
 talk title: Jesus is lynched in Nazareth
-notes: coming soon
+notes: notes/jesus-preaches-in-nazareth.pdf
+audio: coming soon
+talk number: 07
 old notes file: Notes - Jesus is lynched in Nazareth.pdf
 link:

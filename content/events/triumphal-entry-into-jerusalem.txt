@@ -6,7 +6,9 @@ luke: 19:28-40
 john: 12:12-19
 talk: https://www.youtube.com/watch?v=b_8BX_t4w7E
 talk title: Jesus and the Triumphant Entry
-notes: coming soon
+notes: notes/triumphal-entry-into-jerusalem.pdf
+audio: coming soon
+talk number: 08
 old notes file: Notes - Jesus' triumphal entry.pdf
 link: https://www.youtube.com/watch?v=9qibJ7lXaq0&list=PLk1F
 link title: What have the Romans ever done for us?

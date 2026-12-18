@@ -6,6 +6,8 @@ luke:
 john:
 talk: https://www.youtube.com/watch?v=UO3UewL69V0
 talk title: Jesus & his mother Mary
-notes: coming soon
+notes: notes/wise-men-visit-escape-to-egypt.pdf
+audio: coming soon
+talk number: 06
 old notes file: Notes - Jesus and his mother Mary.pdf
 link:

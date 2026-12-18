@@ -6,6 +6,8 @@ luke:
 john: 14:8-21
 talk: https://www.youtube.com/watch?v=ZoTH1mwIRdw
 talk title: Jesus said - They will do even greater things
-notes: coming soon
+notes: notes/they-will-do-even-greater-things.pdf
+audio: coming soon
+talk number: 34
 old notes file: Notes - Greater things sermon.pdf
 link:

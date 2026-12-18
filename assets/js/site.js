@@ -28,7 +28,8 @@
     play: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
     doc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6v18h12V7zM14 3v4h4"/></svg>',
     link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>',
-    clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>'
+    clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+    audio: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>'
   };
 
   // ---------- Small helpers ----------
@@ -98,7 +99,9 @@
     return links;
   }
 
-  function isSoon(notes) { return /^coming soon$/i.test(notes || ''); }
+  function isSoon(value) { return /^coming soon$/i.test(value || ''); }
+  // An event is one of the talks if it has a video, a recording or notes (ready or coming soon)
+  function isTalk(ev) { return !!(ev.talk || ev.audio || ev.notes); }
 
   // ---------- Reading the timeline (shared by the Welcome and Timeline pages) ----------
   // Returns [{ title, id, events: [...] }]. With withEvents=false only counts are read.
@@ -200,7 +203,28 @@
     $('#player-title').textContent = title;
     $('#player-meta').textContent = meta || '';
     $('#player-yt').href = url;
+    $('#player-yt').textContent = 'Open on YouTube';
+    $('#player-video').classList.remove('is-audio');
     embed($('#player-video'), id, startTime(url));
+    openDialog(player);
+    if (!player._wired) {
+      player._wired = true;
+      player.addEventListener('close', function () { $('#player-video').innerHTML = ''; });
+    }
+  }
+
+  // The talk's audio recording, played in the same player
+  function playAudio(url, title, meta) {
+    var player = $('#player');
+    if (!player) { window.open(url, '_blank', 'noopener'); return; }
+    $('#player-title').textContent = title;
+    $('#player-meta').textContent = meta || '';
+    $('#player-yt').href = url;
+    $('#player-yt').textContent = 'Open the audio file';
+    var box = $('#player-video');
+    box.classList.add('is-audio', 'playing');
+    box.innerHTML = '<audio controls autoplay preload="auto"></audio>';
+    $('audio', box).src = url;
     openDialog(player);
     if (!player._wired) {
       player._wired = true;
@@ -221,19 +245,28 @@
         (links.length ? links.join('<br>') : '<span class="none" aria-hidden="true">&middot;</span>') + '</span>';
     }).join('');
 
-    var acts = '';
+    // The talk columns: Watch (YouTube), Audio (the recording), Sermon notes (PDF), and an optional extra link.
+    // A talk with a piece not ready yet shows "Coming soon" in that column.
+    var talk = isTalk(ev);
+    var soon = function (what) {
+      return '<span class="act act-soon" title="' + what + ' coming soon"><span class="what">' + what + ':&nbsp;</span>Coming soon</span>';
+    };
+    var watch = '', audio = '', notes = '', link = '';
     if (ev.talk) {
-      acts += '<a class="act act-listen" href="' + esc(ev.talk) + '" target="_blank" rel="noopener" data-play' +
+      watch = '<a class="act act-watch" href="' + esc(ev.talk) + '" target="_blank" rel="noopener" data-play' +
         ' data-title="' + esc(ev['talk title'] || title) + '" data-meta="' + esc(title + (refsText.length ? ' · ' + refsText.join(' · ') : '')) + '"' +
-        ' aria-label="Listen to the talk: ' + esc(ev['talk title'] || title) + '">' + ICON.play + 'Listen</a>';
-    }
-    if (isSoon(ev.notes)) {
-      acts += '<span class="act act-soon" title="Notes coming soon" aria-label="Notes coming soon">' + ICON.clock + '<span class="w">Notes soon</span></span>';
-    } else if (ev.notes) {
-      acts += extLink(ev.notes, ICON.doc + 'Read', ' class="act act-read" aria-label="Read the notes for ' + esc(title) + ' (PDF)"');
-    }
+        ' aria-label="Watch the talk: ' + esc(ev['talk title'] || title) + '">' + ICON.play + 'Watch</a>';
+    } else if (talk) { watch = soon('Video'); }
+    if (ev.audio && !isSoon(ev.audio)) {
+      audio = '<a class="act act-audio" href="' + esc(ev.audio) + '" target="_blank" rel="noopener" data-audio' +
+        ' data-title="' + esc(ev['talk title'] || title) + '" data-meta="' + esc(title + (refsText.length ? ' · ' + refsText.join(' · ') : '')) + '"' +
+        ' aria-label="Listen to the audio: ' + esc(ev['talk title'] || title) + '">' + ICON.audio + 'Audio</a>';
+    } else if (talk) { audio = soon('Audio'); }
+    if (ev.notes && !isSoon(ev.notes)) {
+      notes = extLink(ev.notes, ICON.doc + 'Sermon notes', ' class="act act-notes" aria-label="Sermon notes for ' + esc(title) + ' (PDF)"');
+    } else if (talk) { notes = soon('Notes'); }
     if (ev.link) {
-      acts += extLink(ev.link, ICON.link + 'Link', ' class="act act-link" title="' + esc(ev['link title'] || 'A related link') + '"' +
+      link = extLink(ev.link, ICON.link + '<span class="visually-hidden">Link</span>', ' class="act act-link" title="' + esc(ev['link title'] || 'A related link') + '"' +
         ' aria-label="' + esc(ev['link title'] || 'Related link for ' + title) + '"');
     }
 
@@ -241,7 +274,7 @@
       '<h3 class="h-title"><a href="#' + esc(ev._name) + '">' + esc(title) + '</a>' +
       (TYPE_NAMES[type] ? '<span class="kind">' + TYPE_NAMES[type] + '</span>' : '') + '</h3>' +
       '<div class="refs-m">' + cells + '</div>' +
-      '<div class="acts">' + acts + '</div></li>';
+      '<div class="acts-m"><span class="c">' + watch + '</span><span class="c">' + audio + '</span><span class="c">' + notes + '</span><span class="c">' + link + '</span></div></li>';
   }
 
   function buildTimeline() {
@@ -255,7 +288,7 @@
           '<h2 id="' + c.id + '-h">' + esc(c.title) + '</h2>' +
           '<span class="meta"><span data-count>' + c.events.length + '</span> events' + (talks ? ' &middot; ' + talks + (talks === 1 ? ' talk' : ' talks') : '') + '</span></div>' +
           '<ol class="harmony">' +
-          '<li class="h-row h-head" aria-hidden="true"><span>Event</span><span>Matthew</span><span>Mark</span><span>Luke</span><span>John</span><span>Talk &amp; notes</span></li>' +
+          '<li class="h-row h-head" aria-hidden="true"><span>Event</span><span>Matthew</span><span>Mark</span><span>Luke</span><span>John</span><span>Watch</span><span>Audio</span><span>Sermon notes</span><span></span></li>' +
           c.events.map(eventRow).join('') + '</ol></section>';
       }).join('') + '<p class="empty-state" id="tl-none" hidden>Nothing matches that. Try another word, or show everything.</p>';
 
@@ -264,10 +297,11 @@
       }).join('');
 
       box.addEventListener('click', function (e) {
-        var a = e.target.closest('[data-play]');
+        var a = e.target.closest('[data-play], [data-audio]');
         if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
         e.preventDefault();
-        playTalk(a.href, a.getAttribute('data-title'), a.getAttribute('data-meta'));
+        if (a.hasAttribute('data-audio')) playAudio(a.href, a.getAttribute('data-title'), a.getAttribute('data-meta'));
+        else playTalk(a.href, a.getAttribute('data-title'), a.getAttribute('data-meta'));
       });
 
       buildNotesList(chapters);
@@ -318,7 +352,7 @@
         var inChapter = 0;
         c.events.forEach(function (ev) {
           var ok = (!state.type || (ev.type || 'event').toLowerCase() === state.type) &&
-            (!state.talks || !!ev.talk) &&
+            (!state.talks || isTalk(ev)) &&
             state.words.every(function (w) { return ev._text.indexOf(w) >= 0; });
           if (ev._el) ev._el.hidden = !ok;
           if (ok) inChapter++;

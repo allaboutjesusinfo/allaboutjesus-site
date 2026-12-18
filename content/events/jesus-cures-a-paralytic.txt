@@ -6,6 +6,8 @@ luke: 5:17-26
 john:
 talk: http://www.youtube.com/watch?v=_3H0Qx0YXyU&feature=youtu.be
 talk title: Jesus heals a paralysed man
-notes: coming soon
+notes: notes/jesus-cures-a-paralytic.pdf
+audio: coming soon
+talk number: 73
 old notes file: Notes - Jesus heals the paralytic-1.pdf
 link:

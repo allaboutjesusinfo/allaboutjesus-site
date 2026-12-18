@@ -6,6 +6,8 @@ luke:
 john: 16:5-15
 talk: https://www.youtube.com/watch?v=IO8A889TIfg
 talk title: Jesus said All that God has is mine ! (How Big is Jesus?)
-notes: coming soon
+notes: notes/jesus-final-teaching-part-3-the-work-of-the-holy-spirit.pdf
+audio: coming soon
+talk number: 86
 old notes file: 86 Notes - How big is Jesus.pdf
 link:

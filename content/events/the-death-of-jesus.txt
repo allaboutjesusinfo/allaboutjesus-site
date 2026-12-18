@@ -6,6 +6,8 @@ luke: 23:44-49
 john: 19:28-37
 talk: https://www.youtube.com/watch?v=6HHIaM8EuHk
 talk title: Jesus said It Is Finished
-notes: coming soon
+notes: notes/the-death-of-jesus.pdf
+audio: coming soon
+talk number: 68
 old notes file: Notes-Jesus said It is finished.pdf
 link:

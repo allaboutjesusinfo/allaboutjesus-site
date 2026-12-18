@@ -6,6 +6,8 @@ luke: 13:6-9
 john:
 talk: https://www.youtube.com/watch?v=DUksNl9l0sE
 talk title: (this video is no longer available on YouTube)
-notes: coming soon
+notes: notes/parable-of-the-barren-fig-tree.pdf
+audio: coming soon
+talk number: 53
 old notes file: Notes - Parable of the Barren Fig Tree.pdf
 link:

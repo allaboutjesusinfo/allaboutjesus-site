@@ -6,6 +6,8 @@ luke: 19:11-27
 john:
 talk: https://www.youtube.com/watch?v=dsIr6h281XE&feature=youtu.be
 talk title: Parable of the Gold Coins
-notes: coming soon
+notes: notes/parable-of-the-gold-coins.pdf
+audio: coming soon
+talk number: 24
 old notes file: 24 Notes - The Parable of the Gold Coins.pdf
 link:

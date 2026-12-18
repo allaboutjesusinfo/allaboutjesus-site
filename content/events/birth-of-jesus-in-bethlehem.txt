@@ -6,7 +6,9 @@ luke: 2:1-7
 john:
 talk: https://www.youtube.com/watch?v=fGB3bkUNK9k
 talk title: Jesus is born in Bethlehem
-notes: coming soon
+notes: notes/birth-of-jesus-in-bethlehem.pdf
+audio: coming soon
+talk number: 26
 old notes file: Notes - Jesus in born in Bethlehem.pdf
 link: https://www.youtube.com/watch?v=USalIdFCr9U
 link title: Lego Nativity - Link Video for talk Jesus was born in Bethlehem

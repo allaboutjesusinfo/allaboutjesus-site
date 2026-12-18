@@ -7,5 +7,7 @@ john:
 talk: https://www.youtube.com/watch?v=0LnypnVCv3E&feature=youtu.be
 talk title: Parable of the Tree and its Fruit
 notes: coming soon
+audio: coming soon
+talk number: 48
 old notes file: Notes - The Tree and its Fruit.pdf
 link:

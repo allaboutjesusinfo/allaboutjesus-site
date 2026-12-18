@@ -6,6 +6,8 @@ luke:
 john:
 talk: https://www.youtube.com/watch?v=J-xZecsGWoA
 talk title: Story of John the Baptist
-notes: coming soon
+notes: notes/death-of-john-the-baptist.pdf
+audio: coming soon
+talk number: 16
 old notes file: Notes - Death of John The Baptist.pdf
 link:

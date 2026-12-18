@@ -6,6 +6,8 @@ luke: 6:1-5
 john:
 talk: https://www.youtube.com/watch?v=Bjm-iA3Map0
 talk title: Jesus, David and the Sabbath
-notes: coming soon
+notes: notes/disciples-pick-grain-on-the-sabbath.pdf
+audio: coming soon
+talk number: 17
 old notes file: Notes - Jesus, David and the Sabbath.pdf
 link:

@@ -5,5 +5,7 @@ mark:
 luke:
 john: 10:1-21
 talk:
-notes:
+notes: notes/parable-of-the-good-shepherd.pdf
+audio: coming soon
+talk number: 89
 link:

@@ -5,5 +5,7 @@ mark:
 luke: 17:11-19
 john:
 talk:
-notes:
+notes: notes/ten-lepers-are-cleansed.pdf
+audio: coming soon
+talk number: 90
 link:

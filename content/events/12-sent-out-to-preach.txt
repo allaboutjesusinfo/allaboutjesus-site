@@ -6,6 +6,8 @@ luke: 9:1-6
 john:
 talk: https://www.youtube.com/watch?v=guKFoXWDdck&t=398s
 talk title: Jesus sends out his 12 disciples
-notes: coming soon
+notes: notes/12-sent-out-to-preach.pdf
+audio: coming soon
+talk number: 59
 old notes file: Notes - Jesus sends out the 12 disciples.pdf
 link:

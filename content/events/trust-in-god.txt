@@ -6,6 +6,8 @@ luke: 12:22-31
 john:
 talk: https://www.youtube.com/watch?v=AOLOW2a0S8Q
 talk title: Jesus said Seek first the Kingdom of God
-notes: coming soon
+notes: notes/trust-in-god.pdf
+audio: coming soon
+talk number: 87
 old notes file: 87 Notes - Seek first the kingdom of God.pdf
 link:

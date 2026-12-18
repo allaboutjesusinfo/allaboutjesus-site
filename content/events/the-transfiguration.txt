@@ -5,5 +5,7 @@ mark: 9:2-13
 luke: 9:28-36
 john:
 talk:
-notes:
+notes: notes/the-transfiguration.pdf
+audio: coming soon
+talk number: 88
 link:

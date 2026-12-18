@@ -6,6 +6,8 @@ luke: 19:1-10
 john:
 talk: https://www.youtube.com/watch?v=1nTdKl34C74
 talk title: Jesus and Zacchaeus  (and the healing of Blind Bartimaeus)
-notes: coming soon
+notes: notes/jesus-and-zacchaeus.pdf
+audio: coming soon
+talk number: 21
 old notes file: Notes - Jesus and Zacchaeus.pdf
 link:

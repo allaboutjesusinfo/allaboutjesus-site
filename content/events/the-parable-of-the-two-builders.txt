@@ -6,6 +6,8 @@ luke: 6:46-49
 john:
 talk: https://www.youtube.com/watch?v=gJ3FXhaNN6g
 talk title: Parable of the Wise Man and the Foolish Man
-notes: coming soon
+notes: notes/the-parable-of-the-two-builders.pdf
+audio: coming soon
+talk number: 20
 old notes file: Notes - The Parable of the two builders.pdf
 link:

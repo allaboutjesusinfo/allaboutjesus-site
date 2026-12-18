@@ -6,6 +6,8 @@ luke:
 john: 13:1-20
 talk: https://www.youtube.com/watch?v=6Pig2gCYwYU
 talk title: Jesus washes his disciples feet (John 13)
-notes: coming soon
+notes: notes/jesus-washes-the-disciples-feet.pdf
+audio: coming soon
+talk number: 63
 old notes file: Notes - Jesus washes his Disciples Feet.pdf
 link:

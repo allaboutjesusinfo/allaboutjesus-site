@@ -6,6 +6,8 @@ luke:
 john: 8:1-11
 talk: http://www.youtube.com/watch?v=qTgOyvBOEvg
 talk title: Jesus and the woman taken in adultery
-notes: coming soon
+notes: notes/adulterous-woman-brought-to-jesus.pdf
+audio: coming soon
+talk number: 30
 old notes file: Notes - Jesus and woman caught in adultery.pdf
 link:

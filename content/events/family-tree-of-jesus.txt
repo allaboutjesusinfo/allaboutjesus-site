@@ -6,6 +6,8 @@ luke: 3:23-38
 john:
 talk: https://www.youtube.com/watch?v=k0Zg4AJ2EXM&feature=youtu.be
 talk title: The Family of Jesus - and its sexual history
-notes: coming soon
+notes: notes/family-tree-of-jesus.pdf
+audio: coming soon
+talk number: 74
 old notes file: Notes - The Family Tree of Jesus.pdf
 link:

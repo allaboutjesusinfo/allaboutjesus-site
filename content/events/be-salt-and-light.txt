@@ -6,6 +6,8 @@ luke:
 john:
 talk: https://www.youtube.com/watch?v=zvYaeOsBRNA
 talk title: Jesus said - Be Salt and Light
-notes: coming soon
+notes: notes/be-salt-and-light.pdf
+audio: coming soon
+talk number: 44
 old notes file: Notes - Salt and Light sermon.pdf
 link:

@@ -71,7 +71,9 @@ luke:
 john: 2:1-12
 talk: http://www.youtube.com/watch?v=3FZ4ElzPKFI
 talk title: Jesus turns water into wine
-notes: coming soon
+notes: notes/jesus-turns-water-into-wine.pdf
+audio: coming soon
+talk number: 05
 old notes file: Notes - Jesus turns water into wine.pdf
 link:
 ```
@@ -84,10 +86,15 @@ What each line means:
 - **matthew, mark, luke, john**: the Bible passages. Each one becomes a link to the NIV text
   on Bible Gateway. Several passages can be separated by spaces (`13:1-9 13:18-23`), and another
   book can be named in front (`Acts 1:16-20`, `1st Cor 15:5`).
-- **talk**: the YouTube link for the green **Listen** button, which plays the talk on the page. Leave empty for no button.
-- **talk title**: the video's title on YouTube, shown when you hover over the button.
-- **notes**: the PDF for the **Read** button, for example `notes/water-into-wine.pdf`.
-  `coming soon` shows a small clock ("notes coming soon") until the notes are added. Leave empty for none.
+- **talk**: the YouTube link for the green **Watch** button, which plays the video on the page.
+- **talk title**: the video's title on YouTube, shown in the player.
+- **notes**: the PDF for the **Sermon notes** button, for example `notes/jesus-turns-water-into-wine.pdf`.
+- **audio**: the link to the talk's audio recording, for the **Audio** button, which plays it on the page.
+  The recordings are kept in the repository's "Talk audio" release on GitHub, because they are too big for the website itself.
+- **talk number**: the talk's number in Kevin's series of 100 talks (it matches the numbers on his files).
+
+For a talk, any of `talk`, `notes` or `audio` that is empty or says `coming soon` shows **Coming soon** in its column.
+An event that has none of them is not a talk, and shows no buttons.
 - **old notes file**: the notes' file name on the old website, to help match them up.
 - **link**: an optional extra link for the **Link** button (and **link title**).
 
@@ -100,8 +107,6 @@ matters to the classic site, where it repeats the column headings.)
 
 ## Things that are placeholders for now
 
-- **Sermon notes.** None of the PDFs are in the project yet, so every Read button says
-  "coming soon". See `notes/README.md` for the list of expected notes.
 - **Contact form.** It is shown as it looked, but it cannot send messages yet, because a simple
   website like this one needs a separate service to receive messages. This will be decided later.
 

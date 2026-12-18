@@ -6,6 +6,8 @@ luke: 18:1-8
 john:
 talk: https://www.youtube.com/watch?v=jH1t1P9Jd50
 talk title: Parable of the Widow and the Judge
-notes: coming soon
+notes: notes/parable-of-the-widow-and-the-judge.pdf
+audio: coming soon
+talk number: 23
 old notes file: Notes -The Parable of the Widow and the Judge.pdf
 link:

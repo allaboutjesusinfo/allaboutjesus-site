@@ -5,5 +5,7 @@ mark:
 luke:
 john:
 talk:
-notes:
+notes: notes/parable-of-the-workers-in-the-vinyard.pdf
+audio: coming soon
+talk number: 45
 link:

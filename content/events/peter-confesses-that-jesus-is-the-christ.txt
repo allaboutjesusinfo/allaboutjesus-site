@@ -6,6 +6,8 @@ luke:
 john:
 talk: https://youtu.be/iPX7Xb9L-cA
 talk title: Jesus said - I will build my Church
-notes: coming soon
+notes: notes/peter-confesses-that-jesus-is-the-christ.pdf
+audio: coming soon
+talk number: 52
 old notes file: Notes - I will build my Church.pdf
 link:

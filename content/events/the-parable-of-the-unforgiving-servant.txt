@@ -6,6 +6,8 @@ luke:
 john:
 talk: https://www.youtube.com/watch?v=uGPXhT4GUUE
 talk title: Parable of the unforgiving servant
-notes: coming soon
+notes: notes/the-parable-of-the-unforgiving-servant.pdf
+audio: coming soon
+talk number: 39
 old notes file: Notes - Parable of Unforgiving servant.pdf
 link:

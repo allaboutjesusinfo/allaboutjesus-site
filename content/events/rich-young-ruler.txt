@@ -6,6 +6,8 @@ luke: 18:18-27
 john:
 talk: http://www.youtube.com/watch?v=fMrKx97dEPA
 talk title: Jesus and the Rich Young Ruler
-notes: coming soon
+notes: notes/rich-young-ruler.pdf
+audio: coming soon
+talk number: 29
 old notes file: Notes - Jesus and the Rich Young Ruler.pdf
 link:

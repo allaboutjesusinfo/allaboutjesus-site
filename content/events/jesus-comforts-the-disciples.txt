@@ -6,6 +6,8 @@ luke:
 john: 14:1-4
 talk: https://www.youtube.com/watch?v=GhAdG6ak_-Q
 talk title: Jesus said I go and prepare a place for you
-notes: coming soon
+notes: notes/jesus-comforts-the-disciples.pdf
+audio: coming soon
+talk number: 69
 old notes file: Notes-I go to prepare a place for you.pdf
 link:

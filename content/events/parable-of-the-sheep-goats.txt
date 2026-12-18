@@ -6,6 +6,8 @@ luke:
 john:
 talk: https://www.youtube.com/watch?v=YiIeLnbZD4c&t=16s
 talk title: Parable of the sheep and goats
-notes: coming soon
+notes: notes/parable-of-the-sheep-goats.pdf
+audio: coming soon
+talk number: 67
 old notes file: Notes-Parable of the Sheep and Goats.pdf
 link:

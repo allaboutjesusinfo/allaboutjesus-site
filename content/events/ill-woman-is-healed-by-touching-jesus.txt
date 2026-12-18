@@ -6,6 +6,8 @@ luke: 8:40-48
 john:
 talk: https://www.youtube.com/watch?v=bYs8UqGh_oc
 talk title: Jesus heals a bleeding lady
-notes: coming soon
+notes: notes/ill-woman-is-healed-by-touching-jesus.pdf
+audio: coming soon
+talk number: 78
 old notes file: 78 Notes - Jesus heals a bleeding lady.pdf
 link:
