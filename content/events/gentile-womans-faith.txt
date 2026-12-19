@@ -1,12 +1,12 @@
-title: Gentile woman's faith
+title: Jesus & the Syro-Phoenician woman
 type: event
 matthew: 15:21-28
 mark: 7:24-30
 luke:
 john:
 talk: https://www.youtube.com/watch?v=3HfTTg3Nogo
-talk title: Jesus and the Syrophoenician woman
-notes: coming soon
+talk title: Jesus and the Syro-Phoenician woman
+notes: notes/gentile-womans-faith.pdf
 audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/25.Jesus.and.Syro-Phoenician.woman.audio.mp3
 talk number: 25
 old notes file: Notes - The Syro-Phoenician woman.pdf
