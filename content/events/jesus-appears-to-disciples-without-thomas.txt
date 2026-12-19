@@ -4,7 +4,7 @@ matthew:
 mark:
 luke: 24:36-46
 john: 20:19-24
-talk:
+talk: https://www.youtube.com/watch?v=tNw42r6t6qE
 talk title: Jesus behind locked doors
 notes: notes/jesus-appears-to-disciples-without-thomas.pdf
 audio: coming soon

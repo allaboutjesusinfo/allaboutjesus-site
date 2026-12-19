@@ -4,7 +4,7 @@ matthew: 6:5-15
 mark:
 luke: 11:1-4
 john:
-talk:
+talk: https://www.youtube.com/watch?v=M3VheoD8umY
 talk title: The Lord's Prayer
 notes: notes/jesus-teaches-the-disciples-how-to-pray.pdf
 audio: coming soon

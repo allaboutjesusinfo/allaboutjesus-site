@@ -4,7 +4,7 @@ matthew:
 mark:
 luke:
 john: 5:16-47
-talk:
+talk: https://www.youtube.com/watch?v=5_BCoo7xiUM
 talk title: Jesus and the Holy Spirit: a life of obedience to the Father
 notes: notes/jesus-challenged-for-healing-on-sabbath.pdf
 audio: coming soon

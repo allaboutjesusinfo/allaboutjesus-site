@@ -4,7 +4,7 @@ matthew:
 mark:
 luke: 17:11-19
 john:
-talk:
+talk: https://www.youtube.com/watch?v=wQ_f9OgOv8k
 notes: notes/ten-lepers-are-cleansed.pdf
 audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/90.Jesus.heals.the.lepers.mp3
 talk number: 90

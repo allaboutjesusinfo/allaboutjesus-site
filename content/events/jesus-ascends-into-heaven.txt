@@ -4,7 +4,7 @@ matthew:
 mark: 16:19-20
 luke: 24:50-53
 john:
-talk:
+talk: https://www.youtube.com/watch?v=dyyho_U4Dko
 notes: notes/jesus-ascends-into-heaven.pdf
 audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/92.Ascension.of.Jesus.mp3
 talk number: 92

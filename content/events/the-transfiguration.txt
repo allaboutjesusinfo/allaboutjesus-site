@@ -4,7 +4,7 @@ matthew: 17:1-13
 mark: 9:2-13
 luke: 9:28-36
 john:
-talk:
+talk: https://www.youtube.com/watch?v=KsvYL0ktKwc
 notes: notes/the-transfiguration.pdf
 audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/88.Transfiguration.of.Jesus.mp3
 talk number: 88

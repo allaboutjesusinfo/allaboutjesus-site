@@ -4,7 +4,7 @@ matthew: 2:1-12
 mark:
 luke:
 john:
-talk:
+talk: https://www.youtube.com/watch?v=WAY3X0lLx1M
 talk title: The Wise Men
 notes: notes/the-wise-men-visit-jesus.pdf
 audio: coming soon

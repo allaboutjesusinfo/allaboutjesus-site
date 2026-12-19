@@ -4,7 +4,7 @@ matthew: 13:24-30 13:36-43
 mark:
 luke:
 john:
-talk:
+talk: https://www.youtube.com/watch?v=DPnSx-xF92A
 notes: notes/parable-of-the-weeds.pdf
 audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/93.Parable.of.the.wheat.and.tares.wav
 talk number: 93

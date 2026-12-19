@@ -4,7 +4,7 @@ matthew: 17:24-27
 mark:
 luke:
 john:
-talk:
+talk: https://www.youtube.com/watch?v=LlvBZm-RakU
 notes: notes/jesus-pays-temple-tax-with-a-miracle.pdf
 audio: coming soon
 talk number: 94

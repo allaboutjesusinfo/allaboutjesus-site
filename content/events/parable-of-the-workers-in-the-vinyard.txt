@@ -4,7 +4,8 @@ matthew: 20:1-16
 mark:
 luke:
 john:
-talk:
+talk: https://www.youtube.com/watch?v=x4NbN2x01KA
+talk title: Parable of the Generous Employer
 notes: notes/parable-of-the-workers-in-the-vinyard.pdf
 audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/45.Parable.of.Generous.Employer.audio.mp3
 talk number: 45
