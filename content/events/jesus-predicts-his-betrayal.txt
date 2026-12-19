@@ -1,4 +1,4 @@
-title: John's closeness to Jesus
+title: Jesus predicts betrayal (closeness of John)
 type: event
 matthew: 26:21-25
 mark: 14:18-21
