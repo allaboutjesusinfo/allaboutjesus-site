@@ -6,7 +6,8 @@ luke: 24:1-12
 john: 20:1-13
 talk: https://www.youtube.com/watch?v=PUykgUyCfpw&feature=youtu.be
 talk title: Jesus is Risen ( Easter Story) : Joy comes in the morning
-notes: coming soon
-audio: coming soon
+notes: notes/the-resurrection-of-jesus.pdf
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/49.It.is.Finished.audio.mp3
+talk number: 49
 old notes file: Notes - Joy comes in the morning.pdf
 link:

@@ -6,7 +6,7 @@ luke: 6:43-45
 john:
 talk: https://www.youtube.com/watch?v=0LnypnVCv3E&feature=youtu.be
 talk title: Parable of the Tree and its Fruit
-notes: coming soon
+notes: notes/the-parable-of-the-tree-and-its-fruit.pdf
 audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/48.The.Tree.and.its.fruit.parable.audio.mp3
 talk number: 48
 old notes file: Notes - The Tree and its Fruit.pdf
