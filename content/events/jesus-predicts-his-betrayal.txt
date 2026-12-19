@@ -5,5 +5,8 @@ mark: 14:18-21
 luke: 22:21-23
 john: 13:21-26
 talk:
-notes:
+talk title: Jesus and John the beloved disciple
+notes: notes/jesus-predicts-his-betrayal.pdf
+audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/91.John.the.beloved.disciple.mp3
+talk number: 91
 link:
