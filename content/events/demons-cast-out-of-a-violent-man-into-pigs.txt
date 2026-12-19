@@ -5,5 +5,8 @@ mark: 5:1-20
 luke: 8:26-39
 john:
 talk:
-notes:
+talk title: Jesus delivers the Gadarene demoniac
+notes: notes/demons-cast-out-of-a-violent-man-into-pigs.pdf
+audio: coming soon
+talk number: 95
 link:

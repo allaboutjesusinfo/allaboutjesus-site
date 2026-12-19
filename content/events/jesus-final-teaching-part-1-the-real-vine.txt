@@ -5,5 +5,8 @@ mark:
 luke:
 john: 15:1-17
 talk:
-notes:
+talk title: Fruit on the front line
+notes: notes/jesus-final-teaching-part-1-the-real-vine.pdf
+audio: coming soon
+talk number: 97
 link:
