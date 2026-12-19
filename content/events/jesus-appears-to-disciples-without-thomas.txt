@@ -7,6 +7,6 @@ john: 20:19-24
 talk: https://www.youtube.com/watch?v=tNw42r6t6qE
 talk title: Jesus behind locked doors
 notes: notes/jesus-appears-to-disciples-without-thomas.pdf
-audio: coming soon
+audio: audio/96-jesus-appears-to-disciples-without-thomas.mp3
 talk number: 96
 link:

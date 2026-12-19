@@ -7,6 +7,6 @@ john:
 talk: https://www.youtube.com/watch?v=M3VheoD8umY
 talk title: The Lord's Prayer
 notes: notes/jesus-teaches-the-disciples-how-to-pray.pdf
-audio: coming soon
+audio: audio/99-jesus-teaches-the-disciples-how-to-pray.mp3
 talk number: 99
 link:

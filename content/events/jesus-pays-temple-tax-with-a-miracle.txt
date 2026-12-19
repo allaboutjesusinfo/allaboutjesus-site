@@ -6,6 +6,6 @@ luke:
 john:
 talk: https://www.youtube.com/watch?v=LlvBZm-RakU
 notes: notes/jesus-pays-temple-tax-with-a-miracle.pdf
-audio: coming soon
+audio: audio/94-jesus-pays-temple-tax-with-a-miracle.mp3
 talk number: 94
 link:

@@ -7,6 +7,6 @@ john:
 talk: https://www.youtube.com/watch?v=WAY3X0lLx1M
 talk title: The Wise Men
 notes: notes/the-wise-men-visit-jesus.pdf
-audio: coming soon
+audio: audio/98-the-wise-men-visit-jesus.mp3
 talk number: 98
 link:

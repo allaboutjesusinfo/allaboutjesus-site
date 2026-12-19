@@ -7,6 +7,6 @@ john:
 talk: https://www.youtube.com/watch?v=pv_DrUTHS5A
 talk title: Jesus delivers the Gadarene demoniac
 notes: notes/demons-cast-out-of-a-violent-man-into-pigs.pdf
-audio: coming soon
+audio: audio/95-demons-cast-out-of-a-violent-man-into-pigs.mp3
 talk number: 95
 link:
