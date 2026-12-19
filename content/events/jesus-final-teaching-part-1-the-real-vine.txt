@@ -7,6 +7,6 @@ john: 15:1-17
 talk: https://www.youtube.com/watch?v=2p0LTCorzd8
 talk title: Fruit on the front line
 notes: notes/jesus-final-teaching-part-1-the-real-vine.pdf
-audio: coming soon
+audio: audio/97-jesus-final-teaching-part-1-the-real-vine.mp3
 talk number: 97
 link:
