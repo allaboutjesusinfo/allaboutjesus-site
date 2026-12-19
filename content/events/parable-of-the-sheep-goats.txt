@@ -4,7 +4,7 @@ matthew: 25:31-46
 mark:
 luke:
 john:
-talk: https://www.youtube.com/watch?v=YiIeLnbZD4c&t=16s
+talk: https://www.youtube.com/watch?v=YiIeLnbZD4c
 talk title: Parable of the sheep and goats
 notes: notes/parable-of-the-sheep-goats.pdf
 audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/67.Parable.of.the.sheep.and.goats.audio.mp3

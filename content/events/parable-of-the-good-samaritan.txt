@@ -4,7 +4,7 @@ matthew:
 mark:
 luke: 10:29-37
 john:
-talk: https://www.youtube.com/watch?v=adz0C7O1Q2s&t=1s
+talk: https://www.youtube.com/watch?v=adz0C7O1Q2s
 talk title: The parable of the Good Samaritan
 notes: notes/parable-of-the-good-samaritan.pdf
 audio: https://github.com/allaboutjesusinfo/allaboutjesus-site/releases/download/talk-audio/66.Good.samaritan.parable.audio.mp3
