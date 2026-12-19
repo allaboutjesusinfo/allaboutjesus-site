@@ -1,6 +1,6 @@
 title: The Parable of the tree and it's fruit
 type: parable
-matthew: 5:15-20
+matthew: 7:15-20
 mark:
 luke: 6:43-45
 john:
